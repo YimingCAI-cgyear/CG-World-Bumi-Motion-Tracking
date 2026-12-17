@@ -1,13 +1,12 @@
 # CG-World Motion Tracking on BUMI
 
-[**📄 Paper**](https://arxiv.org/abs/2607.26452) | [**🤗 Dataset**](https://huggingface.co/datasets/YimingCAI-cgyear/CG-World-Dataset-Demo) | [**📊 Benchmark**](https://github.com/YimingCAI-cgyear/CG-World-Benchmark) | [**📖 Detailed Report**](BUMI_evaluation_report.md) | [**中文版**](readme_zh.md)
+[**📄 Paper**](https://arxiv.org/abs/2607.26452) | [**📊 Benchmark**](https://github.com/YimingCAI-cgyear/CG-World-Benchmark) | [**📖 Detailed Report**](BUMI_evaluation_report.md) | [**中文版**](readme_zh.md)
 
 An application of **CG-World** to embodied motion control: training a motion tracking policy on CG-World motion-capture data and evaluating it in closed-loop physics simulation on the **BUMI 21-DOF** robot.
 
 ## 🔔 News
 
 - **[2026-12-16]** Bilingual README and detailed evaluation report released; closed-loop simulation videos and result figures are available.
-- **[2026-12-15]** CG-World Dataset Demo is available on [Hugging Face](https://huggingface.co/datasets/YimingCAI-cgyear/CG-World-Dataset-Demo).
 
 ## Introduction
 
@@ -29,10 +28,6 @@ CG-World not only provides benchmark data for world model research, but also pre
 - **Data source comparison**: Models trained on CG-World mocap data and public LAFAN1 data both complete all reference motions in closed-loop simulation. The CG-World-trained model achieves lower joint error (12.4% on Langzi, 7.9% on proprietary dances) and lower root position error (13.6% and 59.0%, respectively).
 - **Training data scale**: Models trained on 40, 1,000, and the full 6,314 motions show that the full-data model performs best overall, completing 3 of 4 proprietary dances with 83.17% average completion and 56.2% lower joint error than the 40-motion model.
 - **Open challenges**: Dance 01 completion (32.69%) and global root/body position tracking remain to be improved.
-
-## Dataset
-
-Experiments use CG-World motion-capture data. The protocol and schema are provided in [**CG-World-Dataset**](https://github.com/YimingCAI-cgyear/CG-World-Dataset), and a demo sample is available on [Hugging Face](https://huggingface.co/datasets/YimingCAI-cgyear/CG-World-Dataset-Demo).
 
 ## Evaluation
 

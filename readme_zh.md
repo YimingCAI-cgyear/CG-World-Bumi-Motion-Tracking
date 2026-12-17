@@ -1,13 +1,12 @@
 # CG-World 运动跟踪应用：BUMI 机器人
 
-[**📄 论文**](https://arxiv.org/abs/2607.26452) | [**🤗 数据集**](https://huggingface.co/datasets/YimingCAI-cgyear/CG-World-Dataset-Demo) | [**📊 基准**](https://github.com/YimingCAI-cgyear/CG-World-Benchmark) | [**📖 详细报告**](BUMI_evaluation_report_zh.md) | [**English Version**](README.md)
+[**📄 论文**](https://arxiv.org/abs/2607.26452) | [**📊 基准**](https://github.com/YimingCAI-cgyear/CG-World-Benchmark) | [**📖 详细报告**](BUMI_evaluation_report_zh.md) | [**English Version**](README.md)
 
 **CG-World** 在具身运动控制方向的应用：基于 CG-World 动捕数据训练运动跟踪策略，并在 **BUMI 21-DOF** 机器人的物理仿真环境中进行闭环追踪评测。
 
 ## 🔔 更新
 
 - **[2026-12-16]** 中英文 README 与详细评测报告发布；闭环仿真对比视频和结果图表已上线。
-- **[2026-12-15]** CG-World Dataset Demo 在 [Hugging Face](https://huggingface.co/datasets/YimingCAI-cgyear/CG-World-Dataset-Demo) 发布。
 
 ## 简介
 
@@ -29,10 +28,6 @@ CG-World 不仅提供面向世界模型研究的基准数据，其制作过程�
 - **数据来源对比**：基于 CG-World 动捕数据与公开数据集 LAFAN1 训练的模型均完成全部参考动作的闭环追踪。CG-World 数据训练的模型关节误差更低（Langzi 降低 12.4%，自有舞蹈降低 7.9%），根节点位置误差也更低（分别降低 13.6% 和 59.0%）。
 - **训练数据规模**：对比 40 条、1000 条和全量 6314 条数据训练的模型，全量数据模型综合表现最好：完成 4 条自有舞蹈中的 3 条，平均完成度 83.17%，关节误差较 40 条数据模型降低 56.2%。
 - **待改进方向**：Dance 01 完成度（32.69%）以及全局根节点/身体位置追踪仍有优化空间。
-
-## 数据集
-
-实验使用 CG-World 动捕数据。数据协议与 Schema 见 [**CG-World-Dataset**](https://github.com/YimingCAI-cgyear/CG-World-Dataset)，Demo 样例托管在 [Hugging Face](https://huggingface.co/datasets/YimingCAI-cgyear/CG-World-Dataset-Demo)。
 
 ## 评测设置
 
